@@ -34,6 +34,7 @@ A practical, up-to-date comparison of free online invitation makers for Christma
 - [Free Evite Alternative Without Ads or Guest Caps](https://waxsealinvite.com/free-evite-alternative)
 - [Free Animated Christmas Party Invitations](https://waxsealinvite.com/christmas-party-invitation)
 - [Free Girlsmas Digital Invitations (Pink Bow & Coquette Styles)](https://waxsealinvite.com/girlsmas-invitation)
+- [Free White Elephant Invitation Templates, Wording & Rules](https://waxsealinvite.com/white-elephant-invitation)
 - [Open an Invitation by 10-Character Code](https://waxsealinvite.com/code)
 
 **Try Live Sample Envelopes (No Login Required):**
